@@ -1,0 +1,188 @@
+/* =========================================================================
+   CONTENT.JS
+   All written content for the Sales Conversation Pocket Guide lives here,
+   separate from markup and behavior. Edit this file to change wording,
+   add a card, or reorder a table row without touching any component code.
+   ========================================================================= */
+
+const CONTENT = {
+
+  meta: {
+    title: 'Sales Conversation Pocket Guide',
+    eyebrow: 'Instructional Design Portfolio Piece',
+    heading: 'Sales Conversation<br/>Pocket Guide',
+    subheading: 'A Structured Approach to Customer-Centered Selling',
+    stats: [
+      { icon: 'compass', label: '7 Steps' },
+      { icon: 'layers', label: 'C.A.R.E. Framework' },
+      { icon: 'award', label: 'Job Aid' },
+    ],
+    author: 'Eileen Wafford',
+    footerLine1: 'Sales Conversation Pocket Guide',
+    footerLine2: 'Instructional Design Portfolio',
+    footerYear: '2026',
+    footerCredit: 'Made by Eileen Wafford',
+  },
+
+  // Left sidebar / mobile nav, and the anchor each link scrolls to.
+  navSections: [
+    { id: 'section-hero', label: 'Cover', icon: 'book-open' },
+    { id: 'section-map', label: 'Conversation Map', icon: 'map' },
+    { id: 'section-rapport', label: '1. Build Rapport', icon: 'handshake' },
+    { id: 'section-discover', label: '2. Discover Needs', icon: 'search' },
+    { id: 'section-priorities', label: '3. Identify Priorities', icon: 'list-checks' },
+    { id: 'section-recommend', label: '4. Recommend Best Fit', icon: 'target' },
+    { id: 'section-objections', label: '5. Address Questions', icon: 'message-circle' },
+    { id: 'section-understanding', label: '6. Check Understanding', icon: 'check-circle' },
+    { id: 'section-nextsteps', label: '7. Next Steps', icon: 'arrow-right-circle' },
+    { id: 'section-reminders', label: 'Quick Reminders', icon: 'zap' },
+    { id: 'section-care', label: 'C.A.R.E. Framework', icon: 'brain' },
+    { id: 'section-metaphor', label: 'Closing Insight', icon: 'route' },
+  ],
+
+  // The seven-step flow pills on the Conversation Map.
+  flowSteps: [
+    { label: '1. Welcome & Build Rapport', bg: 'bg-teal' },
+    { label: '2. Discover Needs', bg: 'bg-teal-dark' },
+    { label: '3. Identify Priorities', bg: 'bg-navy' },
+    { label: '4. Recommend Best Fit', bg: 'bg-navy-light' },
+    { label: '5. Address Questions', bg: 'bg-gold' },
+    { label: '6. Check Understanding', bg: 'bg-gold-dark' },
+    { label: '7. Next Steps', bg: 'bg-success' },
+  ],
+
+  careChips: [
+    { label: 'Connect', classes: 'bg-teal/10 text-teal-dark' },
+    { label: 'Assess', classes: 'bg-navy/10 text-navy' },
+    { label: 'Recommend', classes: 'bg-gold/15 text-gold-dark' },
+    { label: 'Engage', classes: 'bg-success/10 text-success-dark' },
+  ],
+
+  // One-line summaries shown collapsed; full detail lives behind
+  // "View prompts, examples, and tools" for each of the seven steps.
+  streamlinedSteps: {
+    'section-rapport': 'Create trust, explain the purpose, and invite the customer into the conversation.',
+    'section-discover': 'Use SPIN questions to understand the current situation, friction, impact, and desired outcome.',
+    'section-priorities': 'Clarify what matters most before discussing a solution.',
+    'section-recommend': 'Connect one clear need to the best-fit feature and its practical benefit.',
+    'section-objections': 'Listen, acknowledge, explore, and respond without rushing the conversation.',
+    'section-understanding': 'Confirm comprehension, alignment, and readiness before moving ahead.',
+    'section-nextsteps': 'End with clear ownership: who will do what, and by when.',
+  },
+
+  rapport: {
+    openingFramework: [
+      { icon: 'user', text: 'Greet by name' },
+      { icon: 'briefcase', text: 'State your role and purpose' },
+      { icon: 'list', text: 'Set the agenda collaboratively' },
+      { icon: 'message-circle', text: 'Ask a warm-up question' },
+    ],
+    rapportBuilders: [
+      { technique: 'Mirroring', example: '"So you\'re looking for…"' },
+      { technique: 'Validation', example: '"That makes total sense."' },
+      { technique: 'Pacing', example: '"Let\'s take this at your pace."' },
+      { technique: 'Name use', example: '"Great point, [Name]."' },
+    ],
+    tip: 'First impressions set the tone. Be curious, not salesy.',
+  },
+
+  discover: {
+    spinCards: [
+      { emoji: '🏢', title: 'Situation', accent: 'border-teal', promptClass: 'text-teal-dark', prompt: "What's their current state?", bullets: ['Current setup', 'Timeline', 'Decision-makers'], bulletColor: 'text-teal' },
+      { emoji: '🎯', title: 'Problem', accent: 'border-navy', promptClass: 'text-navy', prompt: "What's causing friction?", bullets: ['Pain points', 'Missed opportunities', 'Frustrations'], bulletColor: 'text-navy' },
+      { emoji: '💡', title: 'Implication', accent: 'border-gold', promptClass: 'text-gold-dark', prompt: 'What happens if nothing changes?', bullets: ['Cost of inaction', 'Business impact', 'Risk exposure'], bulletColor: 'text-gold' },
+      { emoji: '✅', title: 'Need-Payoff', accent: 'border-success', promptClass: 'text-success-dark', prompt: 'What would success look like?', bullets: ['Ideal outcome', 'Key wins', 'ROI expectations'], bulletColor: 'text-success' },
+    ],
+    spinChips: [
+      { label: 'Situation', classes: 'bg-teal/20 text-teal-light' },
+      { label: 'Problem', classes: 'bg-white/10 text-white' },
+      { label: 'Implication', classes: 'bg-gold/20 text-gold-light' },
+      { label: 'Need-Payoff', classes: 'bg-success/20 text-success-light' },
+    ],
+    askLine: 'If you could solve ONE thing today, what would it be?',
+  },
+
+  priorities: {
+    quadrants: [
+      { emoji: '📋', label: 'Plan For', sub: 'High Importance<br/>Low Urgency', bg: 'bg-blue-50', border: 'border-blue-200', text: 'text-blue-700', subText: 'text-blue-500' },
+      { emoji: '🔥', label: 'Act Now', sub: 'High Importance<br/>High Urgency', bg: 'bg-red-50', border: 'border-red-200', text: 'text-red-700', subText: 'text-red-500' },
+      { emoji: '👁️', label: 'Monitor', sub: 'Low Importance<br/>Low Urgency', bg: 'bg-gray-50', border: 'border-gray-200', text: 'text-gray-600', subText: 'text-gray-400' },
+      { emoji: '🔀', label: 'Delegate', sub: 'Low Importance<br/>High Urgency', bg: 'bg-amber-50', border: 'border-amber-200', text: 'text-amber-700', subText: 'text-amber-500' },
+    ],
+  },
+
+  recommend: {
+    formula: [
+      { label: 'Customer Need', classes: 'bg-teal/10 text-teal-dark border-teal/20' },
+      { op: '+' },
+      { label: 'Product Feature', classes: 'bg-navy/10 text-navy border-navy/20' },
+      { op: '+' },
+      { label: 'Proof / Benefit', classes: 'bg-gold/15 text-gold-dark border-gold/20' },
+      { op: '=' },
+      { label: 'Recommendation', classes: 'bg-success/10 text-success-dark border-success/30 font-bold' },
+    ],
+    comparisonTable: {
+      headers: ['Customer Need', 'Recommended Solution', 'Key Feature', 'Expected Outcome'],
+      rows: [
+        ['Reduce admin time', 'Automation Suite', 'Auto-scheduling', '30% time savings'],
+        ['Improve team visibility', 'Dashboard Pro', 'Real-time reporting', 'Fewer status meetings'],
+        ['Scale onboarding', 'Learning Hub', 'Self-paced modules', 'Faster ramp time'],
+        ['Cut support costs', 'AI Assistant', '24/7 self-service', '40% ticket reduction'],
+      ],
+    },
+    tip: 'Always lead with the need, not the product.',
+  },
+
+  objections: {
+    laer: [
+      { letter: 'L', color: 'bg-teal/10 text-teal', title: 'Listen', desc: "Don't interrupt — give them space" },
+      { letter: 'A', color: 'bg-navy/10 text-navy', title: 'Acknowledge', desc: '"I understand where you\'re coming from…"' },
+      { letter: 'E', color: 'bg-gold/15 text-gold-dark', title: 'Explore', desc: '"Can you tell me more about that?"' },
+      { letter: 'R', color: 'bg-success/10 text-success-dark', title: 'Respond', desc: 'Solution-focused and specific' },
+    ],
+    common: [
+      { objection: '"It\'s too expensive."', response: '"Let\'s look at the ROI together…"' },
+      { objection: '"We\'re not ready yet."', response: '"What would make you feel ready?"' },
+      { objection: '"We use a competitor."', response: '"What do you like most about them?"' },
+      { objection: '"I need to think about it."', response: '"Of course — what questions remain?"' },
+    ],
+  },
+
+  understanding: [
+    { emoji: '🧠', title: 'Comprehension Check', promptClass: 'text-teal-dark', prompt: 'Does the customer understand the solution?', questions: ['"Does that make sense?"', '"What questions do you have?"'], iconColor: 'text-teal' },
+    { emoji: '🤝', title: 'Alignment Check', promptClass: 'text-navy', prompt: 'Are we solving the right problem?', questions: ['"Does this match what you had in mind?"', '"What\'s most important to you here?"'], iconColor: 'text-navy' },
+    { emoji: '💬', title: 'Commitment Check', promptClass: 'text-success-dark', prompt: 'Are they ready to move forward?', questions: ['"How does this feel as a next step?"', '"What would you need to feel confident?"'], iconColor: 'text-success' },
+  ],
+
+  nextSteps: {
+    lanes: [
+      { dot: 'bg-teal', label: 'Immediate — Today', labelClasses: 'bg-teal/10 text-teal-dark', iconColor: 'text-teal', items: ['Recap conversation', 'Send summary email', 'Schedule follow-up'] },
+      { dot: 'bg-navy', label: 'Short-Term — This Week', labelClasses: 'bg-navy/10 text-navy', iconColor: 'text-navy', items: ['Share proposal/resources', 'Loop in stakeholders', 'Confirm decision timeline'] },
+      { dot: 'bg-gold', label: 'Long-Term — 30 Days', labelClasses: 'bg-gold/15 text-gold-dark', iconColor: 'text-gold', items: ['Check implementation progress', 'Request referral', 'Schedule success review'] },
+    ],
+    closer: 'WHO does WHAT by WHEN.',
+  },
+
+  reminders: [
+    { emoji: '🎯', text: 'Talk 30%, Listen 70%', classes: 'bg-teal/5 border-teal/15' },
+    { emoji: '🔄', text: 'Always re-state the need before recommending', classes: 'bg-navy/5 border-navy/10' },
+    { emoji: '🧭', text: "Follow the customer's energy, not the script", classes: 'bg-gold/10 border-gold/20' },
+    { emoji: '📝', text: 'Take visible notes — it signals respect', classes: 'bg-lavender border-lavender-dark/50' },
+    { emoji: '💡', text: 'Name the benefit before the feature', classes: 'bg-success/5 border-success/15' },
+    { emoji: '🚫', text: 'Never rush the close — trust the process', classes: 'bg-red-50 border-red-200/50' },
+  ],
+
+  care: {
+    columns: [
+      { letter: 'C', badgeClass: 'bg-teal/20 text-teal-light', title: 'CONNECT', items: ['Build rapport', 'Set agenda', 'Warm-up question'] },
+      { letter: 'A', badgeClass: 'bg-navy-light/50 text-white', title: 'ASSESS', items: ['Discover needs (SPIN)', 'Identify priorities', 'Understand context'] },
+      { letter: 'R', badgeClass: 'bg-gold/20 text-gold-light', title: 'RECOMMEND', items: ['Match solution to need', 'Use the formula', 'Show proof'] },
+      { letter: 'E', badgeClass: 'bg-success/20 text-success-light', title: 'ENGAGE', items: ['Address objections (LAER)', 'Check understanding', 'Confirm next steps'] },
+    ],
+    closer: 'When in doubt — return to CARE.',
+  },
+
+  metaphor: {
+    quote: "A great sales conversation is like a GPS: you don't tell the customer where to go — you help them discover the best route to where they already want to be.",
+  },
+};
